@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create a Blog - InkSpace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>InkSpace.</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="editor-page">
+        <div class="editor-heading">
+            <div>
+                <p class="dashboard-label">YOUR WORKSPACE / NEW STORY</p>
+                <h1>Create a blog</h1>
+                <p>Put your thoughts into words and share them with the InkSpace community.</p>
+            </div>
+            <a class="editor-back-link" href="dashboard.html">Back to dashboard</a>
+        </div>
+
+        <form class="editor-layout" id="blog-form">
+            <section class="editor-main" aria-label="Write your blog">
+                <div class="editor-field">
+                    <label for="blog-title">Title</label>
+                    <input type="text" id="blog-title" name="title" placeholder="Give your story a great title" maxlength="100">
+                    <span class="field-hint">Make it clear, interesting, and yours.</span>
+                </div>
+
+                <div class="editor-field">
+                    <label for="blog-excerpt">Short description</label>
+                    <textarea id="blog-excerpt" name="excerpt" rows="3" maxlength="180" placeholder="What is your story about?"></textarea>
+                    <span class="field-hint">A short summary helps readers know what to expect.</span>
+                </div>
+
+                <div class="editor-field">
+                    <label for="blog-content">Your story</label>
+                    <textarea class="story-input" id="blog-content" name="content" placeholder="Start writing here..."></textarea>
+                    <div class="editor-meta">
+                        <span>Tip: Use paragraphs to make your story easy to read.</span>
+                        <span><span id="word-count">0</span> words</span>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="editor-sidebar" aria-label="Post settings and preview">
+                <section class="editor-panel">
+                    <h2>Post settings</h2>
+                    <div class="editor-field">
+                        <label for="blog-category">Category</label>
+                        <select id="blog-category" name="category">
+                            <option value="">Choose a category</option>
+                            <option>Personal</option>
+                            <option>Technology</option>
+                            <option>Creativity</option>
+                            <option>Lifestyle</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="editor-field">
+                        <label for="cover-image">Cover image URL <span class="optional-label">Optional</span></label>
+                        <input type="url" id="cover-image" name="coverImage" placeholder="https://example.com/image.jpg">
+                    </div>
+                </section>
+
+                <section class="editor-panel preview-panel">
+                    <p class="preview-eyebrow">LIVE PREVIEW</p>
+                    <h2 id="preview-title">Your story title</h2>
+                    <p id="preview-excerpt">Your short description will appear here as a preview.</p>
+                </section>
+
+                <div class="editor-actions">
+                    <button class="save-draft-button" type="button">Save draft</button>
+                    <button class="publish-button" type="submit">Publish story</button>
+                    <p class="form-message" id="editor-message" role="status" aria-live="polite"></p>
+                </div>
+            </aside>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

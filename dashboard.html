@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - InkSpace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>InkSpace.</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+        <aside class="dashboard-sidebar">
+            <h1>My Workspace</h1>
+            <nav class="dashboard-nav" aria-label="Dashboard navigation">
+                <a href="#overview" class="active">Overview</a>
+                <a href="#posts">My Posts</a>
+                <a href="create-blog.html">Create Post</a>
+            </nav>
+        </aside>
+
+        <section class="dashboard-content">
+            <div class="dashboard-heading" id="overview">
+                <div>
+                    <p class="dashboard-label">Dashboard</p>
+                    <h2>Welcome back, Writer</h2>
+                </div>
+                <a href="create-blog.html" class="btn">New Blog</a>
+            </div>
+
+            <div class="stats-grid" aria-label="Blog statistics">
+                <article class="stat-card">
+                    <span>Published</span>
+                    <strong>4</strong>
+                </article>
+                <article class="stat-card">
+                    <span>Drafts</span>
+                    <strong>2</strong>
+                </article>
+                <article class="stat-card">
+                    <span>Views</span>
+                    <strong>1.2K</strong>
+                </article>
+            </div>
+
+            <section class="posts-section" id="posts">
+                <div class="posts-heading">
+                    <h3>Recent Posts</h3>
+                    <a href="create-blog.html">Create a post</a>
+                </div>
+
+                <div class="post-list">
+                    <article class="post-row">
+                        <div>
+                            <h4>Welcome to My Blog</h4>
+                            <p>Discover interesting stories and ideas here.</p>
+                        </div>
+                        <span class="post-status published">Published</span>
+                        <button type="button" class="post-action" aria-label="More options for Welcome to My Blog">•••</button>
+                    </article>
+
+                    <article class="post-row">
+                        <div>
+                            <h4>My Next Great Story</h4>
+                            <p>Work in progress</p>
+                        </div>
+                        <span class="post-status draft">Draft</span>
+                        <button type="button" class="post-action" aria-label="More options for My Next Great Story">•••</button>
+                    </article>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
